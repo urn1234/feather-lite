@@ -1,0 +1,13 @@
+# Build output
+/target/
+
+# Local deliverables (binaries, WebView2 loader, imported personal library pages)
+/dist/
+
+# Raw local measurement output and screenshots from test runs
+/measurements/
+/screenshots/
+
+# Python cache
+__pycache__/
+*.pyc
